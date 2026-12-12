@@ -1,0 +1,7 @@
+expenses.db
+expenses.db-*
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.csv
